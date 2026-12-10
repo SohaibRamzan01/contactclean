@@ -2,7 +2,7 @@
 
 Messy contact lists in. A CRM you can trust out.
 
-[Live demo](https://contactclean.vercel.app) · [Source](https://github.com/SohaibRamzan01/contactclean)
+[Live demo](https://contactclean-sohaib.vercel.app) · [Source](https://github.com/SohaibRamzan01/contactclean)
 
 ContactClean helps sales teams, agencies, and founders review a messy CRM export before importing it into HubSpot, Pipedrive, or a spreadsheet. Upload a CSV of up to 300 contacts / 200 KB, or explore fictional trade-show and webinar lists.
 
