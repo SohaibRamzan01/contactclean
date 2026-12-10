@@ -1,0 +1,4717 @@
+{
+  "trade-show": {
+    "mode": "sample",
+    "recorded": "placeholder",
+    "model": "Illustrative inference · no AI call",
+    "steps": [
+      {
+        "id": "parse",
+        "label": "Parse CSV",
+        "ms": 12
+      },
+      {
+        "id": "normalise",
+        "label": "Normalise",
+        "ms": 19
+      },
+      {
+        "id": "dedupe",
+        "label": "Find duplicates",
+        "ms": 31
+      },
+      {
+        "id": "enrich",
+        "label": "Enrich companies",
+        "ms": 860
+      },
+      {
+        "id": "score",
+        "label": "Score leads",
+        "ms": 4
+      }
+    ],
+    "totalMs": 926,
+    "output": {
+      "before": [
+        {
+          "firstName": "nora",
+          "lastName": "VALE",
+          "email": "nora@kestrel-labs.example",
+          "phone": "+1 (415) 555-0134",
+          "title": "Founder",
+          "company": "Kestrel Labs",
+          "country": "USA",
+          "lastContacted": "2026-11-02"
+        },
+        {
+          "firstName": "Elias",
+          "lastName": "Mercer",
+          "email": "elias.mercer@kestrel-labs.example",
+          "phone": "415.555.0161",
+          "title": "sales director",
+          "company": "Kestrel Labs",
+          "country": "US",
+          "lastContacted": "02/11/2026"
+        },
+        {
+          "firstName": "AMIRA",
+          "lastName": "west",
+          "email": "amira.west@morrow-studio.example",
+          "phone": "0300 1234502",
+          "title": "Head of Operations",
+          "company": "Morrow Studio",
+          "country": "PK",
+          "lastContacted": "2026-11-03"
+        },
+        {
+          "firstName": "Jonah",
+          "lastName": "Reed",
+          "email": "jonah.reed@fernbridge.example",
+          "phone": "030 55501003",
+          "title": "Account Manager",
+          "company": "Fernbridge Consulting",
+          "country": "DE",
+          "lastContacted": "2026-10-28"
+        },
+        {
+          "firstName": "mila",
+          "lastName": "rowan",
+          "email": "mila@pebblecart.example",
+          "phone": "0415 550 104",
+          "title": "Partnerships Lead",
+          "company": "Pebblecart",
+          "country": "Australia",
+          "lastContacted": "2026-11-05"
+        },
+        {
+          "firstName": "Theo",
+          "lastName": "Finch",
+          "email": "theo.finch@willowgrid.example",
+          "phone": "07700 900105",
+          "title": "VP Growth",
+          "company": "Willowgrid Energy",
+          "country": "gb",
+          "lastContacted": "2026-11-06"
+        },
+        {
+          "firstName": "Leena",
+          "lastName": "Ash",
+          "email": "l.ash@brightforge.example",
+          "phone": "07700 900106",
+          "title": "founder & ceo",
+          "company": "Brightforge Manufacturing",
+          "country": "United Kingdom",
+          "lastContacted": "2026-11-07"
+        },
+        {
+          "firstName": "Oscar",
+          "lastName": "WREN",
+          "email": "oscar.wren@kestrel-labs.example",
+          "phone": "(415) 555-0107",
+          "title": "Engineering Manager",
+          "company": "Kestrel Labs",
+          "country": "usa",
+          "lastContacted": "2026-09-14"
+        },
+        {
+          "firstName": "Sana",
+          "lastName": "Bloom",
+          "email": "sana.bloom@@morrow-studio.example",
+          "phone": "0300 1234508",
+          "title": "Creative Director",
+          "company": "Morrow Studio",
+          "country": "Pakistan",
+          "lastContacted": "2026-08-09"
+        },
+        {
+          "firstName": "Felix",
+          "lastName": "Hart",
+          "email": "felixhart88@gmail.example",
+          "phone": "030 55501009",
+          "title": "Consultant",
+          "company": "n/a",
+          "country": "DE",
+          "lastContacted": "2026-11-10"
+        },
+        {
+          "firstName": "Arlo",
+          "lastName": "Quinn",
+          "email": "arlo.quinn@pebblecart.example",
+          "phone": "n/a",
+          "title": "Head of eCommerce",
+          "company": "Pebblecart",
+          "country": "AU",
+          "lastContacted": "2026-11-11"
+        },
+        {
+          "firstName": "Iris",
+          "lastName": "Lane",
+          "email": "iris.lane@willowgrid.example",
+          "phone": "-",
+          "title": "Operations Manager",
+          "company": "Willowgrid Energy",
+          "country": "UK",
+          "lastContacted": "2026-11-12"
+        },
+        {
+          "firstName": "Dara",
+          "lastName": "Fox",
+          "email": "dara.fox@brightforge.example",
+          "phone": "+44 7700 900113",
+          "title": "Procurement Lead",
+          "company": "Brightforge Manufacturing",
+          "country": "England",
+          "lastContacted": "2026-05-13"
+        },
+        {
+          "firstName": "rohan",
+          "lastName": "lake",
+          "email": "rohan.lake@harbourline.example",
+          "phone": "0300 1234514",
+          "title": "Fleet Manager",
+          "company": "Harbourline Logistics",
+          "country": "pk",
+          "lastContacted": "2026-10-02"
+        },
+        {
+          "firstName": "Cleo",
+          "lastName": "Moss",
+          "email": "cleo.moss@quillandledger.example",
+          "phone": "020 7946 0115",
+          "title": "Partner",
+          "company": "Quill & Ledger Accountants",
+          "country": "UK",
+          "lastContacted": "2026-11-15"
+        },
+        {
+          "firstName": "Hugo",
+          "lastName": "Dale",
+          "email": "hugo@fernbridge.example",
+          "phone": "+49 30 55501016",
+          "title": "Director",
+          "company": "Fernbridge Consulting",
+          "country": "Germany",
+          "lastContacted": "2026-07-16"
+        },
+        {
+          "firstName": "Ayla",
+          "lastName": "Frost",
+          "email": "ayla.frost@outlook.example",
+          "phone": "0412 550 117",
+          "title": "Marketing Coordinator",
+          "company": "",
+          "country": "Aus",
+          "lastContacted": "2026-11-17"
+        },
+        {
+          "firstName": "Remy",
+          "lastName": "Stone",
+          "email": "remy.stone@kestrel-labs.example",
+          "phone": "415-555-0118",
+          "title": "Customer Success Manager",
+          "company": "Kestrel Labs",
+          "country": "United States",
+          "lastContacted": "2026-11-18"
+        },
+        {
+          "firstName": "Ida",
+          "lastName": "Birch",
+          "email": "ida.birch@harbourline.example",
+          "phone": "07700 900119",
+          "title": "Head of Finance",
+          "company": "Harbourline Logistics",
+          "country": "GB",
+          "lastContacted": "2026-04-19"
+        },
+        {
+          "firstName": "Kian",
+          "lastName": "Wood",
+          "email": "test",
+          "phone": "n/a",
+          "title": "n/a",
+          "company": "test",
+          "country": "n/a",
+          "lastContacted": "n/a"
+        },
+        {
+          "firstName": "Lila",
+          "lastName": "Shore",
+          "email": "lila.shore@morrow-studio.example",
+          "phone": "0300-1234521",
+          "title": "Account Director",
+          "company": "Morrow Studio",
+          "country": "PK",
+          "lastContacted": "2026-11-21"
+        },
+        {
+          "firstName": "Adam",
+          "lastName": "Crest",
+          "email": "adam.crest@pebblecart.example",
+          "phone": "0415550122",
+          "title": "CTO",
+          "company": "Pebblecart",
+          "country": "AU",
+          "lastContacted": "2026-11-22"
+        },
+        {
+          "firstName": "Esme",
+          "lastName": "Glen",
+          "email": "esme.glen@quillandledger.example",
+          "phone": "020 7946 0123",
+          "title": "Senior Accountant",
+          "company": "Quill & Ledger Accountants",
+          "country": "uk",
+          "lastContacted": "2026-11-23"
+        },
+        {
+          "firstName": "Omar",
+          "lastName": "Field",
+          "email": "omar.field@willowgrid.example",
+          "phone": "07700 900124",
+          "title": "Project Engineer",
+          "company": "Willowgrid Energy",
+          "country": "UK",
+          "lastContacted": "2026-11-24"
+        },
+        {
+          "firstName": "vera",
+          "lastName": "RAIN",
+          "email": "vera.rain@brightforge.example",
+          "phone": "+44 (0)7700 900125",
+          "title": "Plant Manager",
+          "company": "Brightforge Manufacturing",
+          "country": "United Kingdom",
+          "lastContacted": "2026-06-25"
+        },
+        {
+          "firstName": "Noah",
+          "lastName": "Brook",
+          "email": "noah.brook@yahoo.example",
+          "phone": "+1 415 555 0126",
+          "title": "Freelance Designer",
+          "company": "",
+          "country": "US",
+          "lastContacted": "2026-11-26"
+        },
+        {
+          "firstName": "Ines",
+          "lastName": "Fern",
+          "email": "ines.fern@fernbridge.example",
+          "phone": "030 55501027",
+          "title": "Associate",
+          "company": "Fernbridge Consulting",
+          "country": "DE",
+          "lastContacted": "2026-11-27"
+        },
+        {
+          "firstName": "Leo",
+          "lastName": "Marsh",
+          "email": "leo.marsh@harbourline.example",
+          "phone": "0300 1234528",
+          "title": "Operations Director",
+          "company": "Harbourline Logistics",
+          "country": "Pakistan",
+          "lastContacted": "2026-11-28"
+        },
+        {
+          "firstName": "Zara",
+          "lastName": "North",
+          "email": "zara.north@kestrel-labs.example",
+          "phone": "(415) 555-0129",
+          "title": "Head of Product",
+          "company": "Kestrel Labs",
+          "country": "USA",
+          "lastContacted": "2026-11-29"
+        },
+        {
+          "firstName": "Finn",
+          "lastName": "Grove",
+          "email": "finn.grove@pebblecart.example",
+          "phone": "0415 550 130",
+          "title": "Buyer",
+          "company": "Pebblecart",
+          "country": "AU",
+          "lastContacted": "2026-03-30"
+        },
+        {
+          "firstName": "Maya",
+          "lastName": "Elm",
+          "email": "maya.elm@morrow-studio.example",
+          "phone": "0300 1234531",
+          "title": "Producer",
+          "company": "Morrow Studio",
+          "country": "PK",
+          "lastContacted": "2026-11-30"
+        },
+        {
+          "firstName": "Leon",
+          "lastName": "Snow",
+          "email": "leon.snow@quillandledger.example",
+          "phone": "020 7946 0132",
+          "title": "Managing Partner",
+          "company": "Quill & Ledger Accountants",
+          "country": "UK",
+          "lastContacted": "2026-10-01"
+        },
+        {
+          "firstName": "Sara",
+          "lastName": "Wilde",
+          "email": "sara.wilde@willowgrid.example",
+          "phone": "07700 900133",
+          "title": "Head of Sales",
+          "company": "Willowgrid Energy",
+          "country": "gb",
+          "lastContacted": "2026-11-02"
+        },
+        {
+          "firstName": "Ezra",
+          "lastName": "Pike",
+          "email": "ezra.pike@brightforge.example",
+          "phone": "n/a",
+          "title": "Quality Manager",
+          "company": "Brightforge Manufacturing",
+          "country": "UK",
+          "lastContacted": "2026-08-03"
+        },
+        {
+          "firstName": "Alia",
+          "lastName": "Dell",
+          "email": "alia.dell@harbourline.example",
+          "phone": "0300 1234535",
+          "title": "Dispatch Lead",
+          "company": "Harbourline Logistics",
+          "country": "PK",
+          "lastContacted": "2026-11-04"
+        },
+        {
+          "firstName": "Milo",
+          "lastName": "Bay",
+          "email": "milo.bay@fernbridge.example",
+          "phone": "030 55501036",
+          "title": "Analyst",
+          "company": "Fernbridge Consulting",
+          "country": "Deutschland",
+          "lastContacted": "2026-11-05"
+        },
+        {
+          "firstName": "Tara",
+          "lastName": "Wells",
+          "email": "tara.wells@kestrel-labs.example",
+          "phone": "415 555 0137",
+          "title": "VP Engineering",
+          "company": "Kestrel Labs",
+          "country": "US",
+          "lastContacted": "2026-11-06"
+        },
+        {
+          "firstName": "Joel",
+          "lastName": "Rise",
+          "email": "joel.rise@pebblecart.example",
+          "phone": "0415 550 138",
+          "title": "Founder",
+          "company": "Pebblecart",
+          "country": "Australia",
+          "lastContacted": "2026-11-07"
+        },
+        {
+          "firstName": "Hana",
+          "lastName": "Green",
+          "email": "hana.green@morrow-studio.example",
+          "phone": "0300 1234539",
+          "title": "Designer",
+          "company": "Morrow Studio",
+          "country": "PK",
+          "lastContacted": "2026-02-08"
+        },
+        {
+          "firstName": "Owen",
+          "lastName": "Blake",
+          "email": "owen.blake@quillandledger.example",
+          "phone": "020 7946 0140",
+          "title": "Tax Manager",
+          "company": "Quill & Ledger Accountants",
+          "country": "UK",
+          "lastContacted": "2026-11-09"
+        },
+        {
+          "firstName": "Asha",
+          "lastName": "Kent",
+          "email": "asha.kent@willowgrid.example",
+          "phone": "07700 900141",
+          "title": "Sustainability Lead",
+          "company": "Willowgrid Energy",
+          "country": "UK",
+          "lastContacted": "2026-11-10"
+        },
+        {
+          "firstName": "Luca",
+          "lastName": "Shaw",
+          "email": "luca.shaw@brightforge.example",
+          "phone": "07700 900142",
+          "title": "Supply Chain Manager",
+          "company": "Brightforge Manufacturing",
+          "country": "UK",
+          "lastContacted": "2026-11-11"
+        },
+        {
+          "firstName": "Mira",
+          "lastName": "Holt",
+          "email": "mira.holt@harbourline.example",
+          "phone": "0300 1234543",
+          "title": "Customer Service Lead",
+          "company": "Harbourline Logistics",
+          "country": "PK",
+          "lastContacted": "2026-11-12"
+        },
+        {
+          "firstName": "Seth",
+          "lastName": "Rook",
+          "email": "seth.rook@gmail.example",
+          "phone": "030 55501044",
+          "title": "Independent Consultant",
+          "company": "",
+          "country": "DE",
+          "lastContacted": "2026-11-13"
+        },
+        {
+          "firstName": "Anya",
+          "lastName": "Clay",
+          "email": "anya.clay@kestrel-labs.example",
+          "phone": "415.555.0145",
+          "title": "Recruiter",
+          "company": "Kestrel Labs",
+          "country": "USA",
+          "lastContacted": "2026-11-14"
+        },
+        {
+          "firstName": "Reid",
+          "lastName": "Lark",
+          "email": "reid.lark@pebblecart.example",
+          "phone": "0415 550 146",
+          "title": "Warehouse Manager",
+          "company": "Pebblecart",
+          "country": "AU",
+          "lastContacted": "2026-11-15"
+        },
+        {
+          "firstName": "Nina",
+          "lastName": "Moss",
+          "email": "nina.moss@morrow-studio.example",
+          "phone": "0300 1234547",
+          "title": "Head of Strategy",
+          "company": "Morrow Studio",
+          "country": "PK",
+          "lastContacted": "2026-11-16"
+        },
+        {
+          "firstName": "Evan",
+          "lastName": "Cove",
+          "email": "evan.cove@quillandledger.example",
+          "phone": "020 7946 0148",
+          "title": "Bookkeeper",
+          "company": "Quill & Ledger Accountants",
+          "country": "UK",
+          "lastContacted": "2026-11-17"
+        },
+        {
+          "firstName": "Elias",
+          "lastName": "Mercer",
+          "email": "ELIAS.MERCER@KESTREL-LABS.EXAMPLE",
+          "phone": "",
+          "title": "Sales Director",
+          "company": "Kestrel Labs Inc.",
+          "country": "United States",
+          "lastContacted": "2026-11-19"
+        },
+        {
+          "firstName": "Jonha",
+          "lastName": "Reed",
+          "email": "j.reed@fernbridge.example",
+          "phone": "+49 30 55501003",
+          "title": "",
+          "company": "Fernbridge Consulting",
+          "country": "DE",
+          "lastContacted": "2026-11-20"
+        },
+        {
+          "firstName": "Mila",
+          "lastName": "Rowan",
+          "email": "mila@pebblecart.example",
+          "phone": "+61 415 550 104",
+          "title": "Head of Partnerships",
+          "company": "Pebblecart",
+          "country": "AU",
+          "lastContacted": "2026-11-20"
+        },
+        {
+          "firstName": "Theo",
+          "lastName": "Finch",
+          "email": "theo@willowgrid.example",
+          "phone": "07700900105",
+          "title": "VP, Growth",
+          "company": "Willowgrid Energy",
+          "country": "UK",
+          "lastContacted": "2026-10-01"
+        },
+        {
+          "firstName": "Leena",
+          "lastName": "Ash",
+          "email": "leena.ash@brightforge.example",
+          "phone": "+44 7700 900106",
+          "title": "Founder",
+          "company": "",
+          "country": "UK",
+          "lastContacted": "2026-11-21"
+        },
+        {
+          "firstName": "Cleo",
+          "lastName": "Moss",
+          "email": "Cleo.Moss@QuillAndLedger.example",
+          "phone": "020 7946 0115",
+          "title": "Partner",
+          "company": "Quill & Ledger Accountants",
+          "country": "uk",
+          "lastContacted": ""
+        },
+        {
+          "firstName": "Zara",
+          "lastName": "Nort",
+          "email": "z.north@kestrel-labs.example",
+          "phone": "",
+          "title": "Head of Product",
+          "company": "Kestrel Labs",
+          "country": "USA",
+          "lastContacted": "2026-11-22"
+        },
+        {
+          "firstName": "Sara",
+          "lastName": "Wilde",
+          "email": "sara.wilde@willowgrid.example",
+          "phone": "",
+          "title": "",
+          "company": "Willowgrid Energy",
+          "country": "",
+          "lastContacted": "2026-11-23"
+        },
+        {
+          "firstName": "Owen",
+          "lastName": "Blake",
+          "email": "owen.blake@quillandledger.example",
+          "phone": "+44 20 7946 0140",
+          "title": "Tax Manager",
+          "company": "Quill & Ledger Accountants",
+          "country": "GB",
+          "lastContacted": "2026-11-24"
+        },
+        {
+          "firstName": "Adam",
+          "lastName": "Crest",
+          "email": "ADAM.CREST@PEBBLECART.EXAMPLE",
+          "phone": "0415 550 122",
+          "title": "Chief Technology Officer",
+          "company": "Pebblecart",
+          "country": "Australia",
+          "lastContacted": "2026-11-25"
+        },
+        {
+          "firstName": "Hugo",
+          "lastName": "Dale",
+          "email": "hugo.dale@fernbridge.example",
+          "phone": "030 55501016",
+          "title": "Director",
+          "company": "Fernbridge Consulting",
+          "country": "DE",
+          "lastContacted": "2026-11-26"
+        },
+        {
+          "firstName": "Iris",
+          "lastName": "Lane",
+          "email": "iris.lane@willowgrid.example",
+          "phone": "07700 900111",
+          "title": "Ops Manager",
+          "company": "Willowgrid Energy",
+          "country": "UK",
+          "lastContacted": "2026-11-27"
+        }
+      ],
+      "contacts": [
+        {
+          "firstName": "Nora",
+          "lastName": "Vale",
+          "email": "nora@kestrel-labs.example",
+          "phone": "+14155550134",
+          "title": "Founder",
+          "company": "Kestrel Labs",
+          "country": "United States",
+          "lastContacted": "2026-11-02",
+          "id": "contact-1",
+          "sourceRows": [
+            1
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 90,
+          "tier": "A",
+          "domain": "kestrel-labs.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Elias",
+          "lastName": "Mercer",
+          "email": "elias.mercer@kestrel-labs.example",
+          "phone": "+14155550161",
+          "title": "sales director",
+          "company": "Kestrel Labs",
+          "country": "United States",
+          "lastContacted": "2026-11-19",
+          "id": "contact-2",
+          "sourceRows": [
+            2,
+            49
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 95,
+          "tier": "A",
+          "domain": "kestrel-labs.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Amira",
+          "lastName": "West",
+          "email": "amira.west@morrow-studio.example",
+          "phone": "+923001234502",
+          "title": "Head of Operations",
+          "company": "Morrow Studio",
+          "country": "Pakistan",
+          "lastContacted": "2026-11-03",
+          "id": "contact-3",
+          "sourceRows": [
+            3
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 85,
+          "tier": "A",
+          "domain": "morrow-studio.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Jonah",
+          "lastName": "Reed",
+          "email": "jonah.reed@fernbridge.example",
+          "phone": "+493055501003",
+          "title": "Account Manager",
+          "company": "Fernbridge Consulting",
+          "country": "Germany",
+          "lastContacted": "2026-11-20",
+          "id": "contact-4",
+          "sourceRows": [
+            4,
+            50
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 90,
+          "tier": "A",
+          "domain": "fernbridge.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Mila",
+          "lastName": "Rowan",
+          "email": "mila@pebblecart.example",
+          "phone": "+61415550104",
+          "title": "Head of Partnerships",
+          "company": "Pebblecart",
+          "country": "Australia",
+          "lastContacted": "2026-11-20",
+          "id": "contact-5",
+          "sourceRows": [
+            5,
+            51
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 95,
+          "tier": "A",
+          "domain": "pebblecart.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Theo",
+          "lastName": "Finch",
+          "email": "theo.finch@willowgrid.example",
+          "phone": "+447700900105",
+          "title": "VP, Growth",
+          "company": "Willowgrid Energy",
+          "country": "United Kingdom",
+          "lastContacted": "2026-11-06",
+          "id": "contact-6",
+          "sourceRows": [
+            6,
+            52
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 85,
+          "tier": "A",
+          "domain": "willowgrid.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Leena",
+          "lastName": "Ash",
+          "email": "leena.ash@brightforge.example",
+          "phone": "+447700900106",
+          "title": "founder & ceo",
+          "company": "Brightforge Manufacturing",
+          "country": "United Kingdom",
+          "lastContacted": "2026-11-21",
+          "id": "contact-7",
+          "sourceRows": [
+            7,
+            53
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 100,
+          "tier": "A",
+          "domain": "brightforge.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Oscar",
+          "lastName": "Wren",
+          "email": "oscar.wren@kestrel-labs.example",
+          "phone": "+14155550107",
+          "title": "Engineering Manager",
+          "company": "Kestrel Labs",
+          "country": "United States",
+          "lastContacted": "2026-09-14",
+          "id": "contact-8",
+          "sourceRows": [
+            8
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 80,
+          "tier": "A",
+          "domain": "kestrel-labs.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Sana",
+          "lastName": "Bloom",
+          "email": "sana.bloom@@morrow-studio.example",
+          "phone": "+923001234508",
+          "title": "Creative Director",
+          "company": "Morrow Studio",
+          "country": "Pakistan",
+          "lastContacted": "2026-08-09",
+          "id": "contact-9",
+          "sourceRows": [
+            9
+          ],
+          "emailValid": false,
+          "phoneValid": true,
+          "flags": [
+            "Invalid email"
+          ],
+          "score": 55,
+          "tier": "B",
+          "domain": "",
+          "industry": "unknown",
+          "size": "unknown",
+          "confidence": "unknown"
+        },
+        {
+          "firstName": "Felix",
+          "lastName": "Hart",
+          "email": "felixhart88@gmail.example",
+          "phone": "+493055501009",
+          "title": "Consultant",
+          "company": "",
+          "country": "Germany",
+          "lastContacted": "2026-11-10",
+          "id": "contact-10",
+          "sourceRows": [
+            10
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 70,
+          "tier": "B",
+          "domain": "gmail.example",
+          "industry": "unknown",
+          "size": "unknown",
+          "confidence": "unknown"
+        },
+        {
+          "firstName": "Arlo",
+          "lastName": "Quinn",
+          "email": "arlo.quinn@pebblecart.example",
+          "phone": "",
+          "title": "Head of eCommerce",
+          "company": "Pebblecart",
+          "country": "Australia",
+          "lastContacted": "2026-11-11",
+          "id": "contact-11",
+          "sourceRows": [
+            11
+          ],
+          "emailValid": true,
+          "phoneValid": false,
+          "flags": [],
+          "score": 80,
+          "tier": "A",
+          "domain": "pebblecart.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Iris",
+          "lastName": "Lane",
+          "email": "iris.lane@willowgrid.example",
+          "phone": "+447700900111",
+          "title": "Operations Manager",
+          "company": "Willowgrid Energy",
+          "country": "United Kingdom",
+          "lastContacted": "2026-11-27",
+          "id": "contact-12",
+          "sourceRows": [
+            12,
+            60
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 90,
+          "tier": "A",
+          "domain": "willowgrid.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Dara",
+          "lastName": "Fox",
+          "email": "dara.fox@brightforge.example",
+          "phone": "+447700900113",
+          "title": "Procurement Lead",
+          "company": "Brightforge Manufacturing",
+          "country": "England",
+          "lastContacted": "2026-05-13",
+          "id": "contact-13",
+          "sourceRows": [
+            13
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [
+            "Country needs review"
+          ],
+          "score": 60,
+          "tier": "B",
+          "domain": "brightforge.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Rohan",
+          "lastName": "Lake",
+          "email": "rohan.lake@harbourline.example",
+          "phone": "+923001234514",
+          "title": "Fleet Manager",
+          "company": "Harbourline Logistics",
+          "country": "Pakistan",
+          "lastContacted": "2026-10-02",
+          "id": "contact-14",
+          "sourceRows": [
+            14
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 80,
+          "tier": "A",
+          "domain": "harbourline.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Cleo",
+          "lastName": "Moss",
+          "email": "cleo.moss@quillandledger.example",
+          "phone": "+442079460115",
+          "title": "Partner",
+          "company": "Quill & Ledger Accountants",
+          "country": "United Kingdom",
+          "lastContacted": "2026-11-15",
+          "id": "contact-15",
+          "sourceRows": [
+            15,
+            54
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 80,
+          "tier": "A",
+          "domain": "quillandledger.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Hugo",
+          "lastName": "Dale",
+          "email": "hugo.dale@fernbridge.example",
+          "phone": "+493055501016",
+          "title": "Director",
+          "company": "Fernbridge Consulting",
+          "country": "Germany",
+          "lastContacted": "2026-11-26",
+          "id": "contact-16",
+          "sourceRows": [
+            16,
+            59
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 95,
+          "tier": "A",
+          "domain": "fernbridge.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Ayla",
+          "lastName": "Frost",
+          "email": "ayla.frost@outlook.example",
+          "phone": "+61412550117",
+          "title": "Marketing Coordinator",
+          "company": "",
+          "country": "Australia",
+          "lastContacted": "2026-11-17",
+          "id": "contact-17",
+          "sourceRows": [
+            17
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 70,
+          "tier": "B",
+          "domain": "outlook.example",
+          "industry": "unknown",
+          "size": "unknown",
+          "confidence": "unknown"
+        },
+        {
+          "firstName": "Remy",
+          "lastName": "Stone",
+          "email": "remy.stone@kestrel-labs.example",
+          "phone": "+14155550118",
+          "title": "Customer Success Manager",
+          "company": "Kestrel Labs",
+          "country": "United States",
+          "lastContacted": "2026-11-18",
+          "id": "contact-18",
+          "sourceRows": [
+            18
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 90,
+          "tier": "A",
+          "domain": "kestrel-labs.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Ida",
+          "lastName": "Birch",
+          "email": "ida.birch@harbourline.example",
+          "phone": "+447700900119",
+          "title": "Head of Finance",
+          "company": "Harbourline Logistics",
+          "country": "United Kingdom",
+          "lastContacted": "2026-04-19",
+          "id": "contact-19",
+          "sourceRows": [
+            19
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 75,
+          "tier": "A",
+          "domain": "harbourline.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Kian",
+          "lastName": "Wood",
+          "email": "",
+          "phone": "",
+          "title": "",
+          "company": "",
+          "country": "",
+          "lastContacted": "",
+          "id": "contact-20",
+          "sourceRows": [
+            20
+          ],
+          "emailValid": false,
+          "phoneValid": false,
+          "flags": [],
+          "score": 0,
+          "tier": "C",
+          "domain": "",
+          "industry": "unknown",
+          "size": "unknown",
+          "confidence": "unknown"
+        },
+        {
+          "firstName": "Lila",
+          "lastName": "Shore",
+          "email": "lila.shore@morrow-studio.example",
+          "phone": "+923001234521",
+          "title": "Account Director",
+          "company": "Morrow Studio",
+          "country": "Pakistan",
+          "lastContacted": "2026-11-21",
+          "id": "contact-21",
+          "sourceRows": [
+            21
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 95,
+          "tier": "A",
+          "domain": "morrow-studio.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Adam",
+          "lastName": "Crest",
+          "email": "adam.crest@pebblecart.example",
+          "phone": "+61415550122",
+          "title": "Chief Technology Officer",
+          "company": "Pebblecart",
+          "country": "Australia",
+          "lastContacted": "2026-11-25",
+          "id": "contact-22",
+          "sourceRows": [
+            22,
+            58
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 80,
+          "tier": "A",
+          "domain": "pebblecart.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Esme",
+          "lastName": "Glen",
+          "email": "esme.glen@quillandledger.example",
+          "phone": "+442079460123",
+          "title": "Senior Accountant",
+          "company": "Quill & Ledger Accountants",
+          "country": "United Kingdom",
+          "lastContacted": "2026-11-23",
+          "id": "contact-23",
+          "sourceRows": [
+            23
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 80,
+          "tier": "A",
+          "domain": "quillandledger.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Omar",
+          "lastName": "Field",
+          "email": "omar.field@willowgrid.example",
+          "phone": "+447700900124",
+          "title": "Project Engineer",
+          "company": "Willowgrid Energy",
+          "country": "United Kingdom",
+          "lastContacted": "2026-11-24",
+          "id": "contact-24",
+          "sourceRows": [
+            24
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 80,
+          "tier": "A",
+          "domain": "willowgrid.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Vera",
+          "lastName": "Rain",
+          "email": "vera.rain@brightforge.example",
+          "phone": "+44 (0)7700 900125",
+          "title": "Plant Manager",
+          "company": "Brightforge Manufacturing",
+          "country": "United Kingdom",
+          "lastContacted": "2026-06-25",
+          "id": "contact-25",
+          "sourceRows": [
+            25
+          ],
+          "emailValid": true,
+          "phoneValid": false,
+          "flags": [
+            "Phone needs review"
+          ],
+          "score": 60,
+          "tier": "B",
+          "domain": "brightforge.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Noah",
+          "lastName": "Brook",
+          "email": "noah.brook@yahoo.example",
+          "phone": "+14155550126",
+          "title": "Freelance Designer",
+          "company": "",
+          "country": "United States",
+          "lastContacted": "2026-11-26",
+          "id": "contact-26",
+          "sourceRows": [
+            26
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 70,
+          "tier": "B",
+          "domain": "yahoo.example",
+          "industry": "unknown",
+          "size": "unknown",
+          "confidence": "unknown"
+        },
+        {
+          "firstName": "Ines",
+          "lastName": "Fern",
+          "email": "ines.fern@fernbridge.example",
+          "phone": "+493055501027",
+          "title": "Associate",
+          "company": "Fernbridge Consulting",
+          "country": "Germany",
+          "lastContacted": "2026-11-27",
+          "id": "contact-27",
+          "sourceRows": [
+            27
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 80,
+          "tier": "A",
+          "domain": "fernbridge.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Leo",
+          "lastName": "Marsh",
+          "email": "leo.marsh@harbourline.example",
+          "phone": "+923001234528",
+          "title": "Operations Director",
+          "company": "Harbourline Logistics",
+          "country": "Pakistan",
+          "lastContacted": "2026-11-28",
+          "id": "contact-28",
+          "sourceRows": [
+            28
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 95,
+          "tier": "A",
+          "domain": "harbourline.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Zara",
+          "lastName": "North",
+          "email": "zara.north@kestrel-labs.example",
+          "phone": "+14155550129",
+          "title": "Head of Product",
+          "company": "Kestrel Labs",
+          "country": "United States",
+          "lastContacted": "2026-11-29",
+          "id": "contact-29",
+          "sourceRows": [
+            29,
+            55
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 95,
+          "tier": "A",
+          "domain": "kestrel-labs.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Finn",
+          "lastName": "Grove",
+          "email": "finn.grove@pebblecart.example",
+          "phone": "+61415550130",
+          "title": "Buyer",
+          "company": "Pebblecart",
+          "country": "Australia",
+          "lastContacted": "2026-03-30",
+          "id": "contact-30",
+          "sourceRows": [
+            30
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 60,
+          "tier": "B",
+          "domain": "pebblecart.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Maya",
+          "lastName": "Elm",
+          "email": "maya.elm@morrow-studio.example",
+          "phone": "+923001234531",
+          "title": "Producer",
+          "company": "Morrow Studio",
+          "country": "Pakistan",
+          "lastContacted": "2026-11-30",
+          "id": "contact-31",
+          "sourceRows": [
+            31
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 80,
+          "tier": "A",
+          "domain": "morrow-studio.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Leon",
+          "lastName": "Snow",
+          "email": "leon.snow@quillandledger.example",
+          "phone": "+442079460132",
+          "title": "Managing Partner",
+          "company": "Quill & Ledger Accountants",
+          "country": "United Kingdom",
+          "lastContacted": "2026-10-01",
+          "id": "contact-32",
+          "sourceRows": [
+            32
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 70,
+          "tier": "B",
+          "domain": "quillandledger.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Sara",
+          "lastName": "Wilde",
+          "email": "sara.wilde@willowgrid.example",
+          "phone": "+447700900133",
+          "title": "Head of Sales",
+          "company": "Willowgrid Energy",
+          "country": "United Kingdom",
+          "lastContacted": "2026-11-23",
+          "id": "contact-33",
+          "sourceRows": [
+            33,
+            56
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 95,
+          "tier": "A",
+          "domain": "willowgrid.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Ezra",
+          "lastName": "Pike",
+          "email": "ezra.pike@brightforge.example",
+          "phone": "",
+          "title": "Quality Manager",
+          "company": "Brightforge Manufacturing",
+          "country": "United Kingdom",
+          "lastContacted": "2026-08-03",
+          "id": "contact-34",
+          "sourceRows": [
+            34
+          ],
+          "emailValid": true,
+          "phoneValid": false,
+          "flags": [],
+          "score": 60,
+          "tier": "B",
+          "domain": "brightforge.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Alia",
+          "lastName": "Dell",
+          "email": "alia.dell@harbourline.example",
+          "phone": "+923001234535",
+          "title": "Dispatch Lead",
+          "company": "Harbourline Logistics",
+          "country": "Pakistan",
+          "lastContacted": "2026-11-04",
+          "id": "contact-35",
+          "sourceRows": [
+            35
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 70,
+          "tier": "B",
+          "domain": "harbourline.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Milo",
+          "lastName": "Bay",
+          "email": "milo.bay@fernbridge.example",
+          "phone": "+493055501036",
+          "title": "Analyst",
+          "company": "Fernbridge Consulting",
+          "country": "Germany",
+          "lastContacted": "2026-11-05",
+          "id": "contact-36",
+          "sourceRows": [
+            36
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 70,
+          "tier": "B",
+          "domain": "fernbridge.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Tara",
+          "lastName": "Wells",
+          "email": "tara.wells@kestrel-labs.example",
+          "phone": "+14155550137",
+          "title": "VP Engineering",
+          "company": "Kestrel Labs",
+          "country": "United States",
+          "lastContacted": "2026-11-06",
+          "id": "contact-37",
+          "sourceRows": [
+            37
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 85,
+          "tier": "A",
+          "domain": "kestrel-labs.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Joel",
+          "lastName": "Rise",
+          "email": "joel.rise@pebblecart.example",
+          "phone": "+61415550138",
+          "title": "Founder",
+          "company": "Pebblecart",
+          "country": "Australia",
+          "lastContacted": "2026-11-07",
+          "id": "contact-38",
+          "sourceRows": [
+            38
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 90,
+          "tier": "A",
+          "domain": "pebblecart.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Hana",
+          "lastName": "Green",
+          "email": "hana.green@morrow-studio.example",
+          "phone": "+923001234539",
+          "title": "Designer",
+          "company": "Morrow Studio",
+          "country": "Pakistan",
+          "lastContacted": "2026-02-08",
+          "id": "contact-39",
+          "sourceRows": [
+            39
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 60,
+          "tier": "B",
+          "domain": "morrow-studio.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Owen",
+          "lastName": "Blake",
+          "email": "owen.blake@quillandledger.example",
+          "phone": "+442079460140",
+          "title": "Tax Manager",
+          "company": "Quill & Ledger Accountants",
+          "country": "United Kingdom",
+          "lastContacted": "2026-11-24",
+          "id": "contact-40",
+          "sourceRows": [
+            40,
+            57
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 90,
+          "tier": "A",
+          "domain": "quillandledger.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Asha",
+          "lastName": "Kent",
+          "email": "asha.kent@willowgrid.example",
+          "phone": "+447700900141",
+          "title": "Sustainability Lead",
+          "company": "Willowgrid Energy",
+          "country": "United Kingdom",
+          "lastContacted": "2026-11-10",
+          "id": "contact-41",
+          "sourceRows": [
+            41
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 80,
+          "tier": "A",
+          "domain": "willowgrid.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Luca",
+          "lastName": "Shaw",
+          "email": "luca.shaw@brightforge.example",
+          "phone": "+447700900142",
+          "title": "Supply Chain Manager",
+          "company": "Brightforge Manufacturing",
+          "country": "United Kingdom",
+          "lastContacted": "2026-11-11",
+          "id": "contact-42",
+          "sourceRows": [
+            42
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 90,
+          "tier": "A",
+          "domain": "brightforge.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Mira",
+          "lastName": "Holt",
+          "email": "mira.holt@harbourline.example",
+          "phone": "+923001234543",
+          "title": "Customer Service Lead",
+          "company": "Harbourline Logistics",
+          "country": "Pakistan",
+          "lastContacted": "2026-11-12",
+          "id": "contact-43",
+          "sourceRows": [
+            43
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 80,
+          "tier": "A",
+          "domain": "harbourline.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Seth",
+          "lastName": "Rook",
+          "email": "seth.rook@gmail.example",
+          "phone": "+493055501044",
+          "title": "Independent Consultant",
+          "company": "",
+          "country": "Germany",
+          "lastContacted": "2026-11-13",
+          "id": "contact-44",
+          "sourceRows": [
+            44
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 70,
+          "tier": "B",
+          "domain": "gmail.example",
+          "industry": "unknown",
+          "size": "unknown",
+          "confidence": "unknown"
+        },
+        {
+          "firstName": "Anya",
+          "lastName": "Clay",
+          "email": "anya.clay@kestrel-labs.example",
+          "phone": "+14155550145",
+          "title": "Recruiter",
+          "company": "Kestrel Labs",
+          "country": "United States",
+          "lastContacted": "2026-11-14",
+          "id": "contact-45",
+          "sourceRows": [
+            45
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 80,
+          "tier": "A",
+          "domain": "kestrel-labs.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Reid",
+          "lastName": "Lark",
+          "email": "reid.lark@pebblecart.example",
+          "phone": "+61415550146",
+          "title": "Warehouse Manager",
+          "company": "Pebblecart",
+          "country": "Australia",
+          "lastContacted": "2026-11-15",
+          "id": "contact-46",
+          "sourceRows": [
+            46
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 90,
+          "tier": "A",
+          "domain": "pebblecart.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Nina",
+          "lastName": "Moss",
+          "email": "nina.moss@morrow-studio.example",
+          "phone": "+923001234547",
+          "title": "Head of Strategy",
+          "company": "Morrow Studio",
+          "country": "Pakistan",
+          "lastContacted": "2026-11-16",
+          "id": "contact-47",
+          "sourceRows": [
+            47
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 95,
+          "tier": "A",
+          "domain": "morrow-studio.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Evan",
+          "lastName": "Cove",
+          "email": "evan.cove@quillandledger.example",
+          "phone": "+442079460148",
+          "title": "Bookkeeper",
+          "company": "Quill & Ledger Accountants",
+          "country": "United Kingdom",
+          "lastContacted": "2026-11-17",
+          "id": "contact-48",
+          "sourceRows": [
+            48
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 80,
+          "tier": "A",
+          "domain": "quillandledger.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        }
+      ],
+      "changes": [
+        {
+          "row": 1,
+          "field": "firstName",
+          "before": "nora",
+          "after": "Nora",
+          "reason": "Fixed name casing"
+        },
+        {
+          "row": 1,
+          "field": "lastName",
+          "before": "VALE",
+          "after": "Vale",
+          "reason": "Fixed name casing"
+        },
+        {
+          "row": 1,
+          "field": "phone",
+          "before": "+1 (415) 555-0134",
+          "after": "+14155550134",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 1,
+          "field": "country",
+          "before": "USA",
+          "after": "United States",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 2,
+          "field": "phone",
+          "before": "415.555.0161",
+          "after": "+14155550161",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 2,
+          "field": "country",
+          "before": "US",
+          "after": "United States",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 3,
+          "field": "firstName",
+          "before": "AMIRA",
+          "after": "Amira",
+          "reason": "Fixed name casing"
+        },
+        {
+          "row": 3,
+          "field": "lastName",
+          "before": "west",
+          "after": "West",
+          "reason": "Fixed name casing"
+        },
+        {
+          "row": 3,
+          "field": "phone",
+          "before": "0300 1234502",
+          "after": "+923001234502",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 3,
+          "field": "country",
+          "before": "PK",
+          "after": "Pakistan",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 4,
+          "field": "phone",
+          "before": "030 55501003",
+          "after": "+493055501003",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 4,
+          "field": "country",
+          "before": "DE",
+          "after": "Germany",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 5,
+          "field": "firstName",
+          "before": "mila",
+          "after": "Mila",
+          "reason": "Fixed name casing"
+        },
+        {
+          "row": 5,
+          "field": "lastName",
+          "before": "rowan",
+          "after": "Rowan",
+          "reason": "Fixed name casing"
+        },
+        {
+          "row": 5,
+          "field": "phone",
+          "before": "0415 550 104",
+          "after": "+61415550104",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 6,
+          "field": "phone",
+          "before": "07700 900105",
+          "after": "+447700900105",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 6,
+          "field": "country",
+          "before": "gb",
+          "after": "United Kingdom",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 7,
+          "field": "phone",
+          "before": "07700 900106",
+          "after": "+447700900106",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 8,
+          "field": "lastName",
+          "before": "WREN",
+          "after": "Wren",
+          "reason": "Fixed name casing"
+        },
+        {
+          "row": 8,
+          "field": "phone",
+          "before": "(415) 555-0107",
+          "after": "+14155550107",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 8,
+          "field": "country",
+          "before": "usa",
+          "after": "United States",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 9,
+          "field": "phone",
+          "before": "0300 1234508",
+          "after": "+923001234508",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 10,
+          "field": "phone",
+          "before": "030 55501009",
+          "after": "+493055501009",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 10,
+          "field": "company",
+          "before": "n/a",
+          "after": "",
+          "reason": "Removed a junk value"
+        },
+        {
+          "row": 10,
+          "field": "country",
+          "before": "DE",
+          "after": "Germany",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 11,
+          "field": "phone",
+          "before": "n/a",
+          "after": "",
+          "reason": "Removed a junk value"
+        },
+        {
+          "row": 11,
+          "field": "country",
+          "before": "AU",
+          "after": "Australia",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 12,
+          "field": "phone",
+          "before": "-",
+          "after": "",
+          "reason": "Removed a junk value"
+        },
+        {
+          "row": 12,
+          "field": "country",
+          "before": "UK",
+          "after": "United Kingdom",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 13,
+          "field": "phone",
+          "before": "+44 7700 900113",
+          "after": "+447700900113",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 14,
+          "field": "firstName",
+          "before": "rohan",
+          "after": "Rohan",
+          "reason": "Fixed name casing"
+        },
+        {
+          "row": 14,
+          "field": "lastName",
+          "before": "lake",
+          "after": "Lake",
+          "reason": "Fixed name casing"
+        },
+        {
+          "row": 14,
+          "field": "phone",
+          "before": "0300 1234514",
+          "after": "+923001234514",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 14,
+          "field": "country",
+          "before": "pk",
+          "after": "Pakistan",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 15,
+          "field": "phone",
+          "before": "020 7946 0115",
+          "after": "+442079460115",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 15,
+          "field": "country",
+          "before": "UK",
+          "after": "United Kingdom",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 16,
+          "field": "phone",
+          "before": "+49 30 55501016",
+          "after": "+493055501016",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 17,
+          "field": "phone",
+          "before": "0412 550 117",
+          "after": "+61412550117",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 17,
+          "field": "country",
+          "before": "Aus",
+          "after": "Australia",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 18,
+          "field": "phone",
+          "before": "415-555-0118",
+          "after": "+14155550118",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 19,
+          "field": "phone",
+          "before": "07700 900119",
+          "after": "+447700900119",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 19,
+          "field": "country",
+          "before": "GB",
+          "after": "United Kingdom",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 20,
+          "field": "email",
+          "before": "test",
+          "after": "",
+          "reason": "Removed a junk value"
+        },
+        {
+          "row": 20,
+          "field": "phone",
+          "before": "n/a",
+          "after": "",
+          "reason": "Removed a junk value"
+        },
+        {
+          "row": 20,
+          "field": "title",
+          "before": "n/a",
+          "after": "",
+          "reason": "Removed a junk value"
+        },
+        {
+          "row": 20,
+          "field": "company",
+          "before": "test",
+          "after": "",
+          "reason": "Removed a junk value"
+        },
+        {
+          "row": 20,
+          "field": "country",
+          "before": "n/a",
+          "after": "",
+          "reason": "Removed a junk value"
+        },
+        {
+          "row": 20,
+          "field": "lastContacted",
+          "before": "n/a",
+          "after": "",
+          "reason": "Removed a junk value"
+        },
+        {
+          "row": 21,
+          "field": "phone",
+          "before": "0300-1234521",
+          "after": "+923001234521",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 21,
+          "field": "country",
+          "before": "PK",
+          "after": "Pakistan",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 22,
+          "field": "phone",
+          "before": "0415550122",
+          "after": "+61415550122",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 22,
+          "field": "country",
+          "before": "AU",
+          "after": "Australia",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 23,
+          "field": "phone",
+          "before": "020 7946 0123",
+          "after": "+442079460123",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 23,
+          "field": "country",
+          "before": "uk",
+          "after": "United Kingdom",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 24,
+          "field": "phone",
+          "before": "07700 900124",
+          "after": "+447700900124",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 24,
+          "field": "country",
+          "before": "UK",
+          "after": "United Kingdom",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 25,
+          "field": "firstName",
+          "before": "vera",
+          "after": "Vera",
+          "reason": "Fixed name casing"
+        },
+        {
+          "row": 25,
+          "field": "lastName",
+          "before": "RAIN",
+          "after": "Rain",
+          "reason": "Fixed name casing"
+        },
+        {
+          "row": 26,
+          "field": "phone",
+          "before": "+1 415 555 0126",
+          "after": "+14155550126",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 26,
+          "field": "country",
+          "before": "US",
+          "after": "United States",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 27,
+          "field": "phone",
+          "before": "030 55501027",
+          "after": "+493055501027",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 27,
+          "field": "country",
+          "before": "DE",
+          "after": "Germany",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 28,
+          "field": "phone",
+          "before": "0300 1234528",
+          "after": "+923001234528",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 29,
+          "field": "phone",
+          "before": "(415) 555-0129",
+          "after": "+14155550129",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 29,
+          "field": "country",
+          "before": "USA",
+          "after": "United States",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 30,
+          "field": "phone",
+          "before": "0415 550 130",
+          "after": "+61415550130",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 30,
+          "field": "country",
+          "before": "AU",
+          "after": "Australia",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 31,
+          "field": "phone",
+          "before": "0300 1234531",
+          "after": "+923001234531",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 31,
+          "field": "country",
+          "before": "PK",
+          "after": "Pakistan",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 32,
+          "field": "phone",
+          "before": "020 7946 0132",
+          "after": "+442079460132",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 32,
+          "field": "country",
+          "before": "UK",
+          "after": "United Kingdom",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 33,
+          "field": "phone",
+          "before": "07700 900133",
+          "after": "+447700900133",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 33,
+          "field": "country",
+          "before": "gb",
+          "after": "United Kingdom",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 34,
+          "field": "phone",
+          "before": "n/a",
+          "after": "",
+          "reason": "Removed a junk value"
+        },
+        {
+          "row": 34,
+          "field": "country",
+          "before": "UK",
+          "after": "United Kingdom",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 35,
+          "field": "phone",
+          "before": "0300 1234535",
+          "after": "+923001234535",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 35,
+          "field": "country",
+          "before": "PK",
+          "after": "Pakistan",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 36,
+          "field": "phone",
+          "before": "030 55501036",
+          "after": "+493055501036",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 36,
+          "field": "country",
+          "before": "Deutschland",
+          "after": "Germany",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 37,
+          "field": "phone",
+          "before": "415 555 0137",
+          "after": "+14155550137",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 37,
+          "field": "country",
+          "before": "US",
+          "after": "United States",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 38,
+          "field": "phone",
+          "before": "0415 550 138",
+          "after": "+61415550138",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 39,
+          "field": "phone",
+          "before": "0300 1234539",
+          "after": "+923001234539",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 39,
+          "field": "country",
+          "before": "PK",
+          "after": "Pakistan",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 40,
+          "field": "phone",
+          "before": "020 7946 0140",
+          "after": "+442079460140",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 40,
+          "field": "country",
+          "before": "UK",
+          "after": "United Kingdom",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 41,
+          "field": "phone",
+          "before": "07700 900141",
+          "after": "+447700900141",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 41,
+          "field": "country",
+          "before": "UK",
+          "after": "United Kingdom",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 42,
+          "field": "phone",
+          "before": "07700 900142",
+          "after": "+447700900142",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 42,
+          "field": "country",
+          "before": "UK",
+          "after": "United Kingdom",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 43,
+          "field": "phone",
+          "before": "0300 1234543",
+          "after": "+923001234543",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 43,
+          "field": "country",
+          "before": "PK",
+          "after": "Pakistan",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 44,
+          "field": "phone",
+          "before": "030 55501044",
+          "after": "+493055501044",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 44,
+          "field": "country",
+          "before": "DE",
+          "after": "Germany",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 45,
+          "field": "phone",
+          "before": "415.555.0145",
+          "after": "+14155550145",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 45,
+          "field": "country",
+          "before": "USA",
+          "after": "United States",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 46,
+          "field": "phone",
+          "before": "0415 550 146",
+          "after": "+61415550146",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 46,
+          "field": "country",
+          "before": "AU",
+          "after": "Australia",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 47,
+          "field": "phone",
+          "before": "0300 1234547",
+          "after": "+923001234547",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 47,
+          "field": "country",
+          "before": "PK",
+          "after": "Pakistan",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 48,
+          "field": "phone",
+          "before": "020 7946 0148",
+          "after": "+442079460148",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 48,
+          "field": "country",
+          "before": "UK",
+          "after": "United Kingdom",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 49,
+          "field": "email",
+          "before": "ELIAS.MERCER@KESTREL-LABS.EXAMPLE",
+          "after": "elias.mercer@kestrel-labs.example",
+          "reason": "Trimmed and lowercased email"
+        },
+        {
+          "row": 50,
+          "field": "phone",
+          "before": "+49 30 55501003",
+          "after": "+493055501003",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 50,
+          "field": "country",
+          "before": "DE",
+          "after": "Germany",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 51,
+          "field": "phone",
+          "before": "+61 415 550 104",
+          "after": "+61415550104",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 51,
+          "field": "country",
+          "before": "AU",
+          "after": "Australia",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 52,
+          "field": "phone",
+          "before": "07700900105",
+          "after": "+447700900105",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 52,
+          "field": "country",
+          "before": "UK",
+          "after": "United Kingdom",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 53,
+          "field": "phone",
+          "before": "+44 7700 900106",
+          "after": "+447700900106",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 53,
+          "field": "country",
+          "before": "UK",
+          "after": "United Kingdom",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 54,
+          "field": "email",
+          "before": "Cleo.Moss@QuillAndLedger.example",
+          "after": "cleo.moss@quillandledger.example",
+          "reason": "Trimmed and lowercased email"
+        },
+        {
+          "row": 54,
+          "field": "phone",
+          "before": "020 7946 0115",
+          "after": "+442079460115",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 54,
+          "field": "country",
+          "before": "uk",
+          "after": "United Kingdom",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 55,
+          "field": "country",
+          "before": "USA",
+          "after": "United States",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 57,
+          "field": "phone",
+          "before": "+44 20 7946 0140",
+          "after": "+442079460140",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 57,
+          "field": "country",
+          "before": "GB",
+          "after": "United Kingdom",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 58,
+          "field": "email",
+          "before": "ADAM.CREST@PEBBLECART.EXAMPLE",
+          "after": "adam.crest@pebblecart.example",
+          "reason": "Trimmed and lowercased email"
+        },
+        {
+          "row": 58,
+          "field": "phone",
+          "before": "0415 550 122",
+          "after": "+61415550122",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 59,
+          "field": "phone",
+          "before": "030 55501016",
+          "after": "+493055501016",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 59,
+          "field": "country",
+          "before": "DE",
+          "after": "Germany",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 60,
+          "field": "phone",
+          "before": "07700 900111",
+          "after": "+447700900111",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 60,
+          "field": "country",
+          "before": "UK",
+          "after": "United Kingdom",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 49,
+          "field": "phone",
+          "before": "",
+          "after": "+14155550161",
+          "reason": "Kept most complete value from merge"
+        },
+        {
+          "row": 49,
+          "field": "title",
+          "before": "Sales Director",
+          "after": "sales director",
+          "reason": "Kept most complete value from merge"
+        },
+        {
+          "row": 49,
+          "field": "company",
+          "before": "Kestrel Labs Inc.",
+          "after": "Kestrel Labs",
+          "reason": "Kept most complete value from merge"
+        },
+        {
+          "row": 2,
+          "field": "lastContacted",
+          "before": "02/11/2026",
+          "after": "2026-11-19",
+          "reason": "Kept latest valid contact date from merge"
+        },
+        {
+          "row": 50,
+          "field": "firstName",
+          "before": "Jonha",
+          "after": "Jonah",
+          "reason": "Kept most complete value from merge"
+        },
+        {
+          "row": 50,
+          "field": "email",
+          "before": "j.reed@fernbridge.example",
+          "after": "jonah.reed@fernbridge.example",
+          "reason": "Kept most complete value from merge"
+        },
+        {
+          "row": 50,
+          "field": "title",
+          "before": "",
+          "after": "Account Manager",
+          "reason": "Kept most complete value from merge"
+        },
+        {
+          "row": 4,
+          "field": "lastContacted",
+          "before": "2026-10-28",
+          "after": "2026-11-20",
+          "reason": "Kept latest valid contact date from merge"
+        },
+        {
+          "row": 5,
+          "field": "title",
+          "before": "Partnerships Lead",
+          "after": "Head of Partnerships",
+          "reason": "Kept most complete value from merge"
+        },
+        {
+          "row": 5,
+          "field": "lastContacted",
+          "before": "2026-11-05",
+          "after": "2026-11-20",
+          "reason": "Kept latest valid contact date from merge"
+        },
+        {
+          "row": 52,
+          "field": "email",
+          "before": "theo@willowgrid.example",
+          "after": "theo.finch@willowgrid.example",
+          "reason": "Kept most complete value from merge"
+        },
+        {
+          "row": 6,
+          "field": "title",
+          "before": "VP Growth",
+          "after": "VP, Growth",
+          "reason": "Kept most complete value from merge"
+        },
+        {
+          "row": 52,
+          "field": "lastContacted",
+          "before": "2026-10-01",
+          "after": "2026-11-06",
+          "reason": "Kept latest valid contact date from merge"
+        },
+        {
+          "row": 7,
+          "field": "email",
+          "before": "l.ash@brightforge.example",
+          "after": "leena.ash@brightforge.example",
+          "reason": "Kept most complete value from merge"
+        },
+        {
+          "row": 53,
+          "field": "title",
+          "before": "Founder",
+          "after": "founder & ceo",
+          "reason": "Kept most complete value from merge"
+        },
+        {
+          "row": 53,
+          "field": "company",
+          "before": "",
+          "after": "Brightforge Manufacturing",
+          "reason": "Kept most complete value from merge"
+        },
+        {
+          "row": 7,
+          "field": "lastContacted",
+          "before": "2026-11-07",
+          "after": "2026-11-21",
+          "reason": "Kept latest valid contact date from merge"
+        },
+        {
+          "row": 12,
+          "field": "phone",
+          "before": "",
+          "after": "+447700900111",
+          "reason": "Kept most complete value from merge"
+        },
+        {
+          "row": 60,
+          "field": "title",
+          "before": "Ops Manager",
+          "after": "Operations Manager",
+          "reason": "Kept most complete value from merge"
+        },
+        {
+          "row": 12,
+          "field": "lastContacted",
+          "before": "2026-11-12",
+          "after": "2026-11-27",
+          "reason": "Kept latest valid contact date from merge"
+        },
+        {
+          "row": 54,
+          "field": "lastContacted",
+          "before": "",
+          "after": "2026-11-15",
+          "reason": "Kept latest valid contact date from merge"
+        },
+        {
+          "row": 16,
+          "field": "email",
+          "before": "hugo@fernbridge.example",
+          "after": "hugo.dale@fernbridge.example",
+          "reason": "Kept most complete value from merge"
+        },
+        {
+          "row": 16,
+          "field": "lastContacted",
+          "before": "2026-07-16",
+          "after": "2026-11-26",
+          "reason": "Kept latest valid contact date from merge"
+        },
+        {
+          "row": 22,
+          "field": "title",
+          "before": "CTO",
+          "after": "Chief Technology Officer",
+          "reason": "Kept most complete value from merge"
+        },
+        {
+          "row": 22,
+          "field": "lastContacted",
+          "before": "2026-11-22",
+          "after": "2026-11-25",
+          "reason": "Kept latest valid contact date from merge"
+        },
+        {
+          "row": 55,
+          "field": "lastName",
+          "before": "Nort",
+          "after": "North",
+          "reason": "Kept most complete value from merge"
+        },
+        {
+          "row": 55,
+          "field": "email",
+          "before": "z.north@kestrel-labs.example",
+          "after": "zara.north@kestrel-labs.example",
+          "reason": "Kept most complete value from merge"
+        },
+        {
+          "row": 55,
+          "field": "phone",
+          "before": "",
+          "after": "+14155550129",
+          "reason": "Kept most complete value from merge"
+        },
+        {
+          "row": 55,
+          "field": "lastContacted",
+          "before": "2026-11-22",
+          "after": "2026-11-29",
+          "reason": "Kept latest valid contact date from merge"
+        },
+        {
+          "row": 56,
+          "field": "phone",
+          "before": "",
+          "after": "+447700900133",
+          "reason": "Kept most complete value from merge"
+        },
+        {
+          "row": 56,
+          "field": "title",
+          "before": "",
+          "after": "Head of Sales",
+          "reason": "Kept most complete value from merge"
+        },
+        {
+          "row": 56,
+          "field": "country",
+          "before": "",
+          "after": "United Kingdom",
+          "reason": "Kept most complete value from merge"
+        },
+        {
+          "row": 33,
+          "field": "lastContacted",
+          "before": "2026-11-02",
+          "after": "2026-11-23",
+          "reason": "Kept latest valid contact date from merge"
+        },
+        {
+          "row": 40,
+          "field": "lastContacted",
+          "before": "2026-11-09",
+          "after": "2026-11-24",
+          "reason": "Kept latest valid contact date from merge"
+        }
+      ],
+      "mergeGroups": [
+        {
+          "rows": [
+            2,
+            49
+          ],
+          "reasons": [
+            "Same email",
+            "Similar name at same company"
+          ],
+          "kept": {
+            "firstName": "Elias",
+            "lastName": "Mercer",
+            "email": "elias.mercer@kestrel-labs.example",
+            "phone": "+14155550161",
+            "title": "sales director",
+            "company": "Kestrel Labs",
+            "country": "United States",
+            "lastContacted": "2026-11-19"
+          }
+        },
+        {
+          "rows": [
+            4,
+            50
+          ],
+          "reasons": [
+            "Same phone",
+            "Similar name at same company"
+          ],
+          "kept": {
+            "firstName": "Jonah",
+            "lastName": "Reed",
+            "email": "jonah.reed@fernbridge.example",
+            "phone": "+493055501003",
+            "title": "Account Manager",
+            "company": "Fernbridge Consulting",
+            "country": "Germany",
+            "lastContacted": "2026-11-20"
+          }
+        },
+        {
+          "rows": [
+            5,
+            51
+          ],
+          "reasons": [
+            "Same email",
+            "Same phone",
+            "Similar name at same company"
+          ],
+          "kept": {
+            "firstName": "Mila",
+            "lastName": "Rowan",
+            "email": "mila@pebblecart.example",
+            "phone": "+61415550104",
+            "title": "Head of Partnerships",
+            "company": "Pebblecart",
+            "country": "Australia",
+            "lastContacted": "2026-11-20"
+          }
+        },
+        {
+          "rows": [
+            6,
+            52
+          ],
+          "reasons": [
+            "Same phone",
+            "Similar name at same company"
+          ],
+          "kept": {
+            "firstName": "Theo",
+            "lastName": "Finch",
+            "email": "theo.finch@willowgrid.example",
+            "phone": "+447700900105",
+            "title": "VP, Growth",
+            "company": "Willowgrid Energy",
+            "country": "United Kingdom",
+            "lastContacted": "2026-11-06"
+          }
+        },
+        {
+          "rows": [
+            7,
+            53
+          ],
+          "reasons": [
+            "Same phone",
+            "Similar name at same company"
+          ],
+          "kept": {
+            "firstName": "Leena",
+            "lastName": "Ash",
+            "email": "leena.ash@brightforge.example",
+            "phone": "+447700900106",
+            "title": "founder & ceo",
+            "company": "Brightforge Manufacturing",
+            "country": "United Kingdom",
+            "lastContacted": "2026-11-21"
+          }
+        },
+        {
+          "rows": [
+            12,
+            60
+          ],
+          "reasons": [
+            "Same email",
+            "Similar name at same company"
+          ],
+          "kept": {
+            "firstName": "Iris",
+            "lastName": "Lane",
+            "email": "iris.lane@willowgrid.example",
+            "phone": "+447700900111",
+            "title": "Operations Manager",
+            "company": "Willowgrid Energy",
+            "country": "United Kingdom",
+            "lastContacted": "2026-11-27"
+          }
+        },
+        {
+          "rows": [
+            15,
+            54
+          ],
+          "reasons": [
+            "Same email",
+            "Same phone",
+            "Similar name at same company"
+          ],
+          "kept": {
+            "firstName": "Cleo",
+            "lastName": "Moss",
+            "email": "cleo.moss@quillandledger.example",
+            "phone": "+442079460115",
+            "title": "Partner",
+            "company": "Quill & Ledger Accountants",
+            "country": "United Kingdom",
+            "lastContacted": "2026-11-15"
+          }
+        },
+        {
+          "rows": [
+            16,
+            59
+          ],
+          "reasons": [
+            "Same phone",
+            "Similar name at same company"
+          ],
+          "kept": {
+            "firstName": "Hugo",
+            "lastName": "Dale",
+            "email": "hugo.dale@fernbridge.example",
+            "phone": "+493055501016",
+            "title": "Director",
+            "company": "Fernbridge Consulting",
+            "country": "Germany",
+            "lastContacted": "2026-11-26"
+          }
+        },
+        {
+          "rows": [
+            22,
+            58
+          ],
+          "reasons": [
+            "Same email",
+            "Same phone",
+            "Similar name at same company"
+          ],
+          "kept": {
+            "firstName": "Adam",
+            "lastName": "Crest",
+            "email": "adam.crest@pebblecart.example",
+            "phone": "+61415550122",
+            "title": "Chief Technology Officer",
+            "company": "Pebblecart",
+            "country": "Australia",
+            "lastContacted": "2026-11-25"
+          }
+        },
+        {
+          "rows": [
+            29,
+            55
+          ],
+          "reasons": [
+            "Similar name at same company"
+          ],
+          "kept": {
+            "firstName": "Zara",
+            "lastName": "North",
+            "email": "zara.north@kestrel-labs.example",
+            "phone": "+14155550129",
+            "title": "Head of Product",
+            "company": "Kestrel Labs",
+            "country": "United States",
+            "lastContacted": "2026-11-29"
+          }
+        },
+        {
+          "rows": [
+            33,
+            56
+          ],
+          "reasons": [
+            "Same email",
+            "Similar name at same company"
+          ],
+          "kept": {
+            "firstName": "Sara",
+            "lastName": "Wilde",
+            "email": "sara.wilde@willowgrid.example",
+            "phone": "+447700900133",
+            "title": "Head of Sales",
+            "company": "Willowgrid Energy",
+            "country": "United Kingdom",
+            "lastContacted": "2026-11-23"
+          }
+        },
+        {
+          "rows": [
+            40,
+            57
+          ],
+          "reasons": [
+            "Same email",
+            "Same phone",
+            "Similar name at same company"
+          ],
+          "kept": {
+            "firstName": "Owen",
+            "lastName": "Blake",
+            "email": "owen.blake@quillandledger.example",
+            "phone": "+442079460140",
+            "title": "Tax Manager",
+            "company": "Quill & Ledger Accountants",
+            "country": "United Kingdom",
+            "lastContacted": "2026-11-24"
+          }
+        }
+      ],
+      "domains": [
+        {
+          "domain": "kestrel-labs.example",
+          "companyName": "Kestrel Labs"
+        },
+        {
+          "domain": "morrow-studio.example",
+          "companyName": "Morrow Studio"
+        },
+        {
+          "domain": "fernbridge.example",
+          "companyName": "Fernbridge Consulting"
+        },
+        {
+          "domain": "pebblecart.example",
+          "companyName": "Pebblecart"
+        },
+        {
+          "domain": "willowgrid.example",
+          "companyName": "Willowgrid Energy"
+        },
+        {
+          "domain": "brightforge.example",
+          "companyName": "Brightforge Manufacturing"
+        },
+        {
+          "domain": "harbourline.example",
+          "companyName": "Harbourline Logistics"
+        },
+        {
+          "domain": "quillandledger.example",
+          "companyName": "Quill & Ledger Accountants"
+        }
+      ],
+      "asOf": "2026-12-10",
+      "stats": {
+        "rowsIn": 60,
+        "rowsOut": 48,
+        "duplicatesMerged": 12,
+        "fieldsFixed": 156,
+        "invalidEmails": 1,
+        "enrichedCompanies": 8
+      }
+    }
+  },
+  "webinar": {
+    "mode": "sample",
+    "recorded": "placeholder",
+    "model": "Illustrative inference · no AI call",
+    "steps": [
+      {
+        "id": "parse",
+        "label": "Parse CSV",
+        "ms": 12
+      },
+      {
+        "id": "normalise",
+        "label": "Normalise",
+        "ms": 19
+      },
+      {
+        "id": "dedupe",
+        "label": "Find duplicates",
+        "ms": 31
+      },
+      {
+        "id": "enrich",
+        "label": "Enrich companies",
+        "ms": 860
+      },
+      {
+        "id": "score",
+        "label": "Score leads",
+        "ms": 4
+      }
+    ],
+    "totalMs": 926,
+    "output": {
+      "before": [
+        {
+          "firstName": "vera",
+          "lastName": "RAIN",
+          "email": "vera.rain@brightforge.example",
+          "phone": "+44 (0)7700 900125",
+          "title": "Plant Manager",
+          "company": "Brightforge Manufacturing",
+          "country": "united kingdom",
+          "lastContacted": ""
+        },
+        {
+          "firstName": "Noah",
+          "lastName": "Brook",
+          "email": "noah.brook@yahoo.example",
+          "phone": "+1 415 555 0126",
+          "title": "Freelance Designer",
+          "company": "",
+          "country": "US",
+          "lastContacted": "2026-11-26"
+        },
+        {
+          "firstName": "Ines",
+          "lastName": "Fern",
+          "email": "ines.fern@fernbridge.example",
+          "phone": "030 55501027",
+          "title": "Associate",
+          "company": "Fernbridge Consulting",
+          "country": "DE",
+          "lastContacted": "2026-11-27"
+        },
+        {
+          "firstName": "Leo",
+          "lastName": "Marsh",
+          "email": "leo.marsh@harbourline.example",
+          "phone": "0300 1234528",
+          "title": "Operations Director",
+          "company": "Harbourline Logistics",
+          "country": "Pakistan",
+          "lastContacted": "2026-11-28"
+        },
+        {
+          "firstName": "Zara",
+          "lastName": "North",
+          "email": "zara.north@kestrel-labs.example",
+          "phone": "(415) 555-0129",
+          "title": "Head of Product",
+          "company": "Kestrel Labs",
+          "country": "USA",
+          "lastContacted": "2026-11-29"
+        },
+        {
+          "firstName": "Finn",
+          "lastName": "Grove",
+          "email": "finn.grove@pebblecart.example",
+          "phone": "0415 550 130",
+          "title": "Buyer",
+          "company": "Pebblecart",
+          "country": "au",
+          "lastContacted": "2026-03-30"
+        },
+        {
+          "firstName": "Maya",
+          "lastName": "Elm",
+          "email": "maya.elm@morrow-studio.example",
+          "phone": "0300 1234531",
+          "title": "Producer",
+          "company": "Morrow Studio",
+          "country": "PK",
+          "lastContacted": "2026-11-30"
+        },
+        {
+          "firstName": "Leon",
+          "lastName": "Snow",
+          "email": "leon.snow@quillandledger.example",
+          "phone": "020 7946 0132",
+          "title": "Managing Partner",
+          "company": "Quill & Ledger Accountants",
+          "country": "UK",
+          "lastContacted": ""
+        },
+        {
+          "firstName": "Sara",
+          "lastName": "Wilde",
+          "email": "sara.wilde@willowgrid.example",
+          "phone": "07700 900133",
+          "title": "Head of Sales",
+          "company": "Willowgrid Energy",
+          "country": "gb",
+          "lastContacted": "2026-11-02"
+        },
+        {
+          "firstName": "Ezra",
+          "lastName": "Pike",
+          "email": "ezra.pike@brightforge.example",
+          "phone": "n/a",
+          "title": "Quality Manager",
+          "company": "Brightforge Manufacturing",
+          "country": "UK",
+          "lastContacted": "2026-08-03"
+        },
+        {
+          "firstName": "Alia",
+          "lastName": "Dell",
+          "email": "alia.dell@harbourline.example",
+          "phone": "0300 1234535",
+          "title": "Dispatch Lead",
+          "company": "Harbourline Logistics",
+          "country": "pk",
+          "lastContacted": "2026-11-04"
+        },
+        {
+          "firstName": "Milo",
+          "lastName": "Bay",
+          "email": "milo.bay@fernbridge.example",
+          "phone": "030 55501036",
+          "title": "Analyst",
+          "company": "Fernbridge Consulting",
+          "country": "Deutschland",
+          "lastContacted": "2026-11-05"
+        },
+        {
+          "firstName": "Tara",
+          "lastName": "Wells",
+          "email": "tara.wells@kestrel-labs.example",
+          "phone": "415 555 0137",
+          "title": "VP Engineering",
+          "company": "Kestrel Labs",
+          "country": "US",
+          "lastContacted": "2026-11-06"
+        },
+        {
+          "firstName": "Joel",
+          "lastName": "Rise",
+          "email": "joel.rise@pebblecart.example",
+          "phone": "0415 550 138",
+          "title": "Founder",
+          "company": "Pebblecart",
+          "country": "Australia",
+          "lastContacted": "2026-11-07"
+        },
+        {
+          "firstName": "Hana",
+          "lastName": "Green",
+          "email": "hana.green@morrow-studio.example",
+          "phone": "0300 1234539",
+          "title": "Designer",
+          "company": "Morrow Studio",
+          "country": "PK",
+          "lastContacted": ""
+        },
+        {
+          "firstName": "Owen",
+          "lastName": "Blake",
+          "email": "owen.blake@quillandledger.example",
+          "phone": "020 7946 0140",
+          "title": "Tax Manager",
+          "company": "Quill & Ledger Accountants",
+          "country": "uk",
+          "lastContacted": "2026-11-09"
+        },
+        {
+          "firstName": "Asha",
+          "lastName": "Kent",
+          "email": "asha.kent@willowgrid.example",
+          "phone": "07700 900141",
+          "title": "Sustainability Lead",
+          "company": "Willowgrid Energy",
+          "country": "UK",
+          "lastContacted": "2026-11-10"
+        },
+        {
+          "firstName": "Luca",
+          "lastName": "Shaw",
+          "email": "luca.shaw@brightforge.example",
+          "phone": "07700 900142",
+          "title": "Supply Chain Manager",
+          "company": "Brightforge Manufacturing",
+          "country": "UK",
+          "lastContacted": "2026-11-11"
+        },
+        {
+          "firstName": "Mira",
+          "lastName": "Holt",
+          "email": "mira.holt@harbourline.example",
+          "phone": "0300 1234543",
+          "title": "Customer Service Lead",
+          "company": "Harbourline Logistics",
+          "country": "PK",
+          "lastContacted": "2026-11-12"
+        },
+        {
+          "firstName": "Seth",
+          "lastName": "Rook",
+          "email": "seth.rook@gmail.example",
+          "phone": "030 55501044",
+          "title": "Independent Consultant",
+          "company": "",
+          "country": "DE",
+          "lastContacted": "2026-11-13"
+        },
+        {
+          "firstName": "Anya",
+          "lastName": "Clay",
+          "email": "anya.clay@kestrel-labs.example",
+          "phone": "415.555.0145",
+          "title": "Recruiter",
+          "company": "Kestrel Labs",
+          "country": "usa",
+          "lastContacted": "2026-11-14"
+        },
+        {
+          "firstName": "Reid",
+          "lastName": "Lark",
+          "email": "reid.lark@pebblecart.example",
+          "phone": "0415 550 146",
+          "title": "Warehouse Manager",
+          "company": "Pebblecart",
+          "country": "AU",
+          "lastContacted": ""
+        },
+        {
+          "firstName": "Nina",
+          "lastName": "Moss",
+          "email": "nina.moss@morrow-studio.example",
+          "phone": "0300 1234547",
+          "title": "Head of Strategy",
+          "company": "Morrow Studio",
+          "country": "PK",
+          "lastContacted": "2026-11-16"
+        },
+        {
+          "firstName": "Evan",
+          "lastName": "Cove",
+          "email": "evan.cove@quillandledger.example",
+          "phone": "020 7946 0148",
+          "title": "Bookkeeper",
+          "company": "Quill & Ledger Accountants",
+          "country": "UK",
+          "lastContacted": "2026-11-17"
+        },
+        {
+          "firstName": "Zara",
+          "lastName": "North",
+          "email": "ZARA.NORTH@KESTREL-LABS.EXAMPLE",
+          "phone": "",
+          "title": "Head of Product",
+          "company": "Kestrel Labs",
+          "country": "US",
+          "lastContacted": "2026-12-01"
+        },
+        {
+          "firstName": "Owen",
+          "lastName": "Blak",
+          "email": "o.blake@quillandledger.example",
+          "phone": "020 7946 0140",
+          "title": "",
+          "company": "Quill & Ledger Accountants",
+          "country": "UK",
+          "lastContacted": "2026-12-01"
+        },
+        {
+          "firstName": "Hana",
+          "lastName": "Green",
+          "email": "hana.green@morrow-studio.example",
+          "phone": "+92 300 1234539",
+          "title": "Senior Designer",
+          "company": "Morrow Studio",
+          "country": "Pakistan",
+          "lastContacted": "2026-12-02"
+        },
+        {
+          "firstName": "Reid",
+          "lastName": "Lark",
+          "email": "reid.lark@pebblecart.example",
+          "phone": "",
+          "title": "",
+          "company": "Pebblecart",
+          "country": "AU",
+          "lastContacted": ""
+        },
+        {
+          "firstName": "Asha",
+          "lastName": "Kent",
+          "email": "asha.kent@willowgrid.example",
+          "phone": "+44 7700 900141",
+          "title": "Head of Sustainability",
+          "company": "Willowgrid Energy",
+          "country": "gb",
+          "lastContacted": "2026-12-02"
+        },
+        {
+          "firstName": "Tara",
+          "lastName": "Wells",
+          "email": "t.wells@kestrel-labs.example",
+          "phone": "415 555 0137",
+          "title": "VP Engineering",
+          "company": "Kestrel Labs",
+          "country": "USA",
+          "lastContacted": "2026-12-03"
+        }
+      ],
+      "contacts": [
+        {
+          "firstName": "Vera",
+          "lastName": "Rain",
+          "email": "vera.rain@brightforge.example",
+          "phone": "+44 (0)7700 900125",
+          "title": "Plant Manager",
+          "company": "Brightforge Manufacturing",
+          "country": "United Kingdom",
+          "lastContacted": "",
+          "id": "contact-1",
+          "sourceRows": [
+            1
+          ],
+          "emailValid": true,
+          "phoneValid": false,
+          "flags": [
+            "Phone needs review"
+          ],
+          "score": 55,
+          "tier": "B",
+          "domain": "brightforge.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Noah",
+          "lastName": "Brook",
+          "email": "noah.brook@yahoo.example",
+          "phone": "+14155550126",
+          "title": "Freelance Designer",
+          "company": "",
+          "country": "United States",
+          "lastContacted": "2026-11-26",
+          "id": "contact-2",
+          "sourceRows": [
+            2
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 70,
+          "tier": "B",
+          "domain": "yahoo.example",
+          "industry": "unknown",
+          "size": "unknown",
+          "confidence": "unknown"
+        },
+        {
+          "firstName": "Ines",
+          "lastName": "Fern",
+          "email": "ines.fern@fernbridge.example",
+          "phone": "+493055501027",
+          "title": "Associate",
+          "company": "Fernbridge Consulting",
+          "country": "Germany",
+          "lastContacted": "2026-11-27",
+          "id": "contact-3",
+          "sourceRows": [
+            3
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 80,
+          "tier": "A",
+          "domain": "fernbridge.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Leo",
+          "lastName": "Marsh",
+          "email": "leo.marsh@harbourline.example",
+          "phone": "+923001234528",
+          "title": "Operations Director",
+          "company": "Harbourline Logistics",
+          "country": "Pakistan",
+          "lastContacted": "2026-11-28",
+          "id": "contact-4",
+          "sourceRows": [
+            4
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 95,
+          "tier": "A",
+          "domain": "harbourline.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Zara",
+          "lastName": "North",
+          "email": "zara.north@kestrel-labs.example",
+          "phone": "+14155550129",
+          "title": "Head of Product",
+          "company": "Kestrel Labs",
+          "country": "United States",
+          "lastContacted": "2026-12-01",
+          "id": "contact-5",
+          "sourceRows": [
+            5,
+            25
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 95,
+          "tier": "A",
+          "domain": "kestrel-labs.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Finn",
+          "lastName": "Grove",
+          "email": "finn.grove@pebblecart.example",
+          "phone": "+61415550130",
+          "title": "Buyer",
+          "company": "Pebblecart",
+          "country": "Australia",
+          "lastContacted": "2026-03-30",
+          "id": "contact-6",
+          "sourceRows": [
+            6
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 60,
+          "tier": "B",
+          "domain": "pebblecart.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Maya",
+          "lastName": "Elm",
+          "email": "maya.elm@morrow-studio.example",
+          "phone": "+923001234531",
+          "title": "Producer",
+          "company": "Morrow Studio",
+          "country": "Pakistan",
+          "lastContacted": "2026-11-30",
+          "id": "contact-7",
+          "sourceRows": [
+            7
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 80,
+          "tier": "A",
+          "domain": "morrow-studio.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Leon",
+          "lastName": "Snow",
+          "email": "leon.snow@quillandledger.example",
+          "phone": "+442079460132",
+          "title": "Managing Partner",
+          "company": "Quill & Ledger Accountants",
+          "country": "United Kingdom",
+          "lastContacted": "",
+          "id": "contact-8",
+          "sourceRows": [
+            8
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 60,
+          "tier": "B",
+          "domain": "quillandledger.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Sara",
+          "lastName": "Wilde",
+          "email": "sara.wilde@willowgrid.example",
+          "phone": "+447700900133",
+          "title": "Head of Sales",
+          "company": "Willowgrid Energy",
+          "country": "United Kingdom",
+          "lastContacted": "2026-11-02",
+          "id": "contact-9",
+          "sourceRows": [
+            9
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 85,
+          "tier": "A",
+          "domain": "willowgrid.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Ezra",
+          "lastName": "Pike",
+          "email": "ezra.pike@brightforge.example",
+          "phone": "",
+          "title": "Quality Manager",
+          "company": "Brightforge Manufacturing",
+          "country": "United Kingdom",
+          "lastContacted": "2026-08-03",
+          "id": "contact-10",
+          "sourceRows": [
+            10
+          ],
+          "emailValid": true,
+          "phoneValid": false,
+          "flags": [],
+          "score": 60,
+          "tier": "B",
+          "domain": "brightforge.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Alia",
+          "lastName": "Dell",
+          "email": "alia.dell@harbourline.example",
+          "phone": "+923001234535",
+          "title": "Dispatch Lead",
+          "company": "Harbourline Logistics",
+          "country": "Pakistan",
+          "lastContacted": "2026-11-04",
+          "id": "contact-11",
+          "sourceRows": [
+            11
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 70,
+          "tier": "B",
+          "domain": "harbourline.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Milo",
+          "lastName": "Bay",
+          "email": "milo.bay@fernbridge.example",
+          "phone": "+493055501036",
+          "title": "Analyst",
+          "company": "Fernbridge Consulting",
+          "country": "Germany",
+          "lastContacted": "2026-11-05",
+          "id": "contact-12",
+          "sourceRows": [
+            12
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 70,
+          "tier": "B",
+          "domain": "fernbridge.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Tara",
+          "lastName": "Wells",
+          "email": "tara.wells@kestrel-labs.example",
+          "phone": "+14155550137",
+          "title": "VP Engineering",
+          "company": "Kestrel Labs",
+          "country": "United States",
+          "lastContacted": "2026-12-03",
+          "id": "contact-13",
+          "sourceRows": [
+            13,
+            30
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 95,
+          "tier": "A",
+          "domain": "kestrel-labs.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Joel",
+          "lastName": "Rise",
+          "email": "joel.rise@pebblecart.example",
+          "phone": "+61415550138",
+          "title": "Founder",
+          "company": "Pebblecart",
+          "country": "Australia",
+          "lastContacted": "2026-11-07",
+          "id": "contact-14",
+          "sourceRows": [
+            14
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 90,
+          "tier": "A",
+          "domain": "pebblecart.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Hana",
+          "lastName": "Green",
+          "email": "hana.green@morrow-studio.example",
+          "phone": "+923001234539",
+          "title": "Senior Designer",
+          "company": "Morrow Studio",
+          "country": "Pakistan",
+          "lastContacted": "2026-12-02",
+          "id": "contact-15",
+          "sourceRows": [
+            15,
+            27
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 80,
+          "tier": "A",
+          "domain": "morrow-studio.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Owen",
+          "lastName": "Blake",
+          "email": "owen.blake@quillandledger.example",
+          "phone": "+442079460140",
+          "title": "Tax Manager",
+          "company": "Quill & Ledger Accountants",
+          "country": "United Kingdom",
+          "lastContacted": "2026-12-01",
+          "id": "contact-16",
+          "sourceRows": [
+            16,
+            26
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 90,
+          "tier": "A",
+          "domain": "quillandledger.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Asha",
+          "lastName": "Kent",
+          "email": "asha.kent@willowgrid.example",
+          "phone": "+447700900141",
+          "title": "Head of Sustainability",
+          "company": "Willowgrid Energy",
+          "country": "United Kingdom",
+          "lastContacted": "2026-12-02",
+          "id": "contact-17",
+          "sourceRows": [
+            17,
+            29
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 95,
+          "tier": "A",
+          "domain": "willowgrid.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Luca",
+          "lastName": "Shaw",
+          "email": "luca.shaw@brightforge.example",
+          "phone": "+447700900142",
+          "title": "Supply Chain Manager",
+          "company": "Brightforge Manufacturing",
+          "country": "United Kingdom",
+          "lastContacted": "2026-11-11",
+          "id": "contact-18",
+          "sourceRows": [
+            18
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 90,
+          "tier": "A",
+          "domain": "brightforge.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Mira",
+          "lastName": "Holt",
+          "email": "mira.holt@harbourline.example",
+          "phone": "+923001234543",
+          "title": "Customer Service Lead",
+          "company": "Harbourline Logistics",
+          "country": "Pakistan",
+          "lastContacted": "2026-11-12",
+          "id": "contact-19",
+          "sourceRows": [
+            19
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 80,
+          "tier": "A",
+          "domain": "harbourline.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Seth",
+          "lastName": "Rook",
+          "email": "seth.rook@gmail.example",
+          "phone": "+493055501044",
+          "title": "Independent Consultant",
+          "company": "",
+          "country": "Germany",
+          "lastContacted": "2026-11-13",
+          "id": "contact-20",
+          "sourceRows": [
+            20
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 70,
+          "tier": "B",
+          "domain": "gmail.example",
+          "industry": "unknown",
+          "size": "unknown",
+          "confidence": "unknown"
+        },
+        {
+          "firstName": "Anya",
+          "lastName": "Clay",
+          "email": "anya.clay@kestrel-labs.example",
+          "phone": "+14155550145",
+          "title": "Recruiter",
+          "company": "Kestrel Labs",
+          "country": "United States",
+          "lastContacted": "2026-11-14",
+          "id": "contact-21",
+          "sourceRows": [
+            21
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 80,
+          "tier": "A",
+          "domain": "kestrel-labs.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Reid",
+          "lastName": "Lark",
+          "email": "reid.lark@pebblecart.example",
+          "phone": "+61415550146",
+          "title": "Warehouse Manager",
+          "company": "Pebblecart",
+          "country": "Australia",
+          "lastContacted": "",
+          "id": "contact-22",
+          "sourceRows": [
+            22,
+            28
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 70,
+          "tier": "B",
+          "domain": "pebblecart.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Nina",
+          "lastName": "Moss",
+          "email": "nina.moss@morrow-studio.example",
+          "phone": "+923001234547",
+          "title": "Head of Strategy",
+          "company": "Morrow Studio",
+          "country": "Pakistan",
+          "lastContacted": "2026-11-16",
+          "id": "contact-23",
+          "sourceRows": [
+            23
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 95,
+          "tier": "A",
+          "domain": "morrow-studio.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        },
+        {
+          "firstName": "Evan",
+          "lastName": "Cove",
+          "email": "evan.cove@quillandledger.example",
+          "phone": "+442079460148",
+          "title": "Bookkeeper",
+          "company": "Quill & Ledger Accountants",
+          "country": "United Kingdom",
+          "lastContacted": "2026-11-17",
+          "id": "contact-24",
+          "sourceRows": [
+            24
+          ],
+          "emailValid": true,
+          "phoneValid": true,
+          "flags": [],
+          "score": 80,
+          "tier": "A",
+          "domain": "quillandledger.example",
+          "industry": "Professional services",
+          "size": "unknown",
+          "confidence": "low"
+        }
+      ],
+      "changes": [
+        {
+          "row": 1,
+          "field": "firstName",
+          "before": "vera",
+          "after": "Vera",
+          "reason": "Fixed name casing"
+        },
+        {
+          "row": 1,
+          "field": "lastName",
+          "before": "RAIN",
+          "after": "Rain",
+          "reason": "Fixed name casing"
+        },
+        {
+          "row": 1,
+          "field": "country",
+          "before": "united kingdom",
+          "after": "United Kingdom",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 2,
+          "field": "phone",
+          "before": "+1 415 555 0126",
+          "after": "+14155550126",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 2,
+          "field": "country",
+          "before": "US",
+          "after": "United States",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 3,
+          "field": "phone",
+          "before": "030 55501027",
+          "after": "+493055501027",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 3,
+          "field": "country",
+          "before": "DE",
+          "after": "Germany",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 4,
+          "field": "phone",
+          "before": "0300 1234528",
+          "after": "+923001234528",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 5,
+          "field": "phone",
+          "before": "(415) 555-0129",
+          "after": "+14155550129",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 5,
+          "field": "country",
+          "before": "USA",
+          "after": "United States",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 6,
+          "field": "phone",
+          "before": "0415 550 130",
+          "after": "+61415550130",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 6,
+          "field": "country",
+          "before": "au",
+          "after": "Australia",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 7,
+          "field": "phone",
+          "before": "0300 1234531",
+          "after": "+923001234531",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 7,
+          "field": "country",
+          "before": "PK",
+          "after": "Pakistan",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 8,
+          "field": "phone",
+          "before": "020 7946 0132",
+          "after": "+442079460132",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 8,
+          "field": "country",
+          "before": "UK",
+          "after": "United Kingdom",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 9,
+          "field": "phone",
+          "before": "07700 900133",
+          "after": "+447700900133",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 9,
+          "field": "country",
+          "before": "gb",
+          "after": "United Kingdom",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 10,
+          "field": "phone",
+          "before": "n/a",
+          "after": "",
+          "reason": "Removed a junk value"
+        },
+        {
+          "row": 10,
+          "field": "country",
+          "before": "UK",
+          "after": "United Kingdom",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 11,
+          "field": "phone",
+          "before": "0300 1234535",
+          "after": "+923001234535",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 11,
+          "field": "country",
+          "before": "pk",
+          "after": "Pakistan",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 12,
+          "field": "phone",
+          "before": "030 55501036",
+          "after": "+493055501036",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 12,
+          "field": "country",
+          "before": "Deutschland",
+          "after": "Germany",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 13,
+          "field": "phone",
+          "before": "415 555 0137",
+          "after": "+14155550137",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 13,
+          "field": "country",
+          "before": "US",
+          "after": "United States",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 14,
+          "field": "phone",
+          "before": "0415 550 138",
+          "after": "+61415550138",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 15,
+          "field": "phone",
+          "before": "0300 1234539",
+          "after": "+923001234539",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 15,
+          "field": "country",
+          "before": "PK",
+          "after": "Pakistan",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 16,
+          "field": "phone",
+          "before": "020 7946 0140",
+          "after": "+442079460140",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 16,
+          "field": "country",
+          "before": "uk",
+          "after": "United Kingdom",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 17,
+          "field": "phone",
+          "before": "07700 900141",
+          "after": "+447700900141",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 17,
+          "field": "country",
+          "before": "UK",
+          "after": "United Kingdom",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 18,
+          "field": "phone",
+          "before": "07700 900142",
+          "after": "+447700900142",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 18,
+          "field": "country",
+          "before": "UK",
+          "after": "United Kingdom",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 19,
+          "field": "phone",
+          "before": "0300 1234543",
+          "after": "+923001234543",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 19,
+          "field": "country",
+          "before": "PK",
+          "after": "Pakistan",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 20,
+          "field": "phone",
+          "before": "030 55501044",
+          "after": "+493055501044",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 20,
+          "field": "country",
+          "before": "DE",
+          "after": "Germany",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 21,
+          "field": "phone",
+          "before": "415.555.0145",
+          "after": "+14155550145",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 21,
+          "field": "country",
+          "before": "usa",
+          "after": "United States",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 22,
+          "field": "phone",
+          "before": "0415 550 146",
+          "after": "+61415550146",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 22,
+          "field": "country",
+          "before": "AU",
+          "after": "Australia",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 23,
+          "field": "phone",
+          "before": "0300 1234547",
+          "after": "+923001234547",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 23,
+          "field": "country",
+          "before": "PK",
+          "after": "Pakistan",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 24,
+          "field": "phone",
+          "before": "020 7946 0148",
+          "after": "+442079460148",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 24,
+          "field": "country",
+          "before": "UK",
+          "after": "United Kingdom",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 25,
+          "field": "email",
+          "before": "ZARA.NORTH@KESTREL-LABS.EXAMPLE",
+          "after": "zara.north@kestrel-labs.example",
+          "reason": "Trimmed and lowercased email"
+        },
+        {
+          "row": 25,
+          "field": "country",
+          "before": "US",
+          "after": "United States",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 26,
+          "field": "phone",
+          "before": "020 7946 0140",
+          "after": "+442079460140",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 26,
+          "field": "country",
+          "before": "UK",
+          "after": "United Kingdom",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 27,
+          "field": "phone",
+          "before": "+92 300 1234539",
+          "after": "+923001234539",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 28,
+          "field": "country",
+          "before": "AU",
+          "after": "Australia",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 29,
+          "field": "phone",
+          "before": "+44 7700 900141",
+          "after": "+447700900141",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 29,
+          "field": "country",
+          "before": "gb",
+          "after": "United Kingdom",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 30,
+          "field": "phone",
+          "before": "415 555 0137",
+          "after": "+14155550137",
+          "reason": "Standardised phone format"
+        },
+        {
+          "row": 30,
+          "field": "country",
+          "before": "USA",
+          "after": "United States",
+          "reason": "Mapped country name"
+        },
+        {
+          "row": 25,
+          "field": "phone",
+          "before": "",
+          "after": "+14155550129",
+          "reason": "Kept most complete value from merge"
+        },
+        {
+          "row": 5,
+          "field": "lastContacted",
+          "before": "2026-11-29",
+          "after": "2026-12-01",
+          "reason": "Kept latest valid contact date from merge"
+        },
+        {
+          "row": 30,
+          "field": "email",
+          "before": "t.wells@kestrel-labs.example",
+          "after": "tara.wells@kestrel-labs.example",
+          "reason": "Kept most complete value from merge"
+        },
+        {
+          "row": 13,
+          "field": "lastContacted",
+          "before": "2026-11-06",
+          "after": "2026-12-03",
+          "reason": "Kept latest valid contact date from merge"
+        },
+        {
+          "row": 15,
+          "field": "title",
+          "before": "Designer",
+          "after": "Senior Designer",
+          "reason": "Kept most complete value from merge"
+        },
+        {
+          "row": 15,
+          "field": "lastContacted",
+          "before": "",
+          "after": "2026-12-02",
+          "reason": "Kept latest valid contact date from merge"
+        },
+        {
+          "row": 26,
+          "field": "lastName",
+          "before": "Blak",
+          "after": "Blake",
+          "reason": "Kept most complete value from merge"
+        },
+        {
+          "row": 26,
+          "field": "email",
+          "before": "o.blake@quillandledger.example",
+          "after": "owen.blake@quillandledger.example",
+          "reason": "Kept most complete value from merge"
+        },
+        {
+          "row": 26,
+          "field": "title",
+          "before": "",
+          "after": "Tax Manager",
+          "reason": "Kept most complete value from merge"
+        },
+        {
+          "row": 16,
+          "field": "lastContacted",
+          "before": "2026-11-09",
+          "after": "2026-12-01",
+          "reason": "Kept latest valid contact date from merge"
+        },
+        {
+          "row": 17,
+          "field": "title",
+          "before": "Sustainability Lead",
+          "after": "Head of Sustainability",
+          "reason": "Kept most complete value from merge"
+        },
+        {
+          "row": 17,
+          "field": "lastContacted",
+          "before": "2026-11-10",
+          "after": "2026-12-02",
+          "reason": "Kept latest valid contact date from merge"
+        },
+        {
+          "row": 28,
+          "field": "phone",
+          "before": "",
+          "after": "+61415550146",
+          "reason": "Kept most complete value from merge"
+        },
+        {
+          "row": 28,
+          "field": "title",
+          "before": "",
+          "after": "Warehouse Manager",
+          "reason": "Kept most complete value from merge"
+        }
+      ],
+      "mergeGroups": [
+        {
+          "rows": [
+            5,
+            25
+          ],
+          "reasons": [
+            "Same email",
+            "Similar name at same company"
+          ],
+          "kept": {
+            "firstName": "Zara",
+            "lastName": "North",
+            "email": "zara.north@kestrel-labs.example",
+            "phone": "+14155550129",
+            "title": "Head of Product",
+            "company": "Kestrel Labs",
+            "country": "United States",
+            "lastContacted": "2026-12-01"
+          }
+        },
+        {
+          "rows": [
+            13,
+            30
+          ],
+          "reasons": [
+            "Same phone",
+            "Similar name at same company"
+          ],
+          "kept": {
+            "firstName": "Tara",
+            "lastName": "Wells",
+            "email": "tara.wells@kestrel-labs.example",
+            "phone": "+14155550137",
+            "title": "VP Engineering",
+            "company": "Kestrel Labs",
+            "country": "United States",
+            "lastContacted": "2026-12-03"
+          }
+        },
+        {
+          "rows": [
+            15,
+            27
+          ],
+          "reasons": [
+            "Same email",
+            "Same phone",
+            "Similar name at same company"
+          ],
+          "kept": {
+            "firstName": "Hana",
+            "lastName": "Green",
+            "email": "hana.green@morrow-studio.example",
+            "phone": "+923001234539",
+            "title": "Senior Designer",
+            "company": "Morrow Studio",
+            "country": "Pakistan",
+            "lastContacted": "2026-12-02"
+          }
+        },
+        {
+          "rows": [
+            16,
+            26
+          ],
+          "reasons": [
+            "Same phone",
+            "Similar name at same company"
+          ],
+          "kept": {
+            "firstName": "Owen",
+            "lastName": "Blake",
+            "email": "owen.blake@quillandledger.example",
+            "phone": "+442079460140",
+            "title": "Tax Manager",
+            "company": "Quill & Ledger Accountants",
+            "country": "United Kingdom",
+            "lastContacted": "2026-12-01"
+          }
+        },
+        {
+          "rows": [
+            17,
+            29
+          ],
+          "reasons": [
+            "Same email",
+            "Same phone",
+            "Similar name at same company"
+          ],
+          "kept": {
+            "firstName": "Asha",
+            "lastName": "Kent",
+            "email": "asha.kent@willowgrid.example",
+            "phone": "+447700900141",
+            "title": "Head of Sustainability",
+            "company": "Willowgrid Energy",
+            "country": "United Kingdom",
+            "lastContacted": "2026-12-02"
+          }
+        },
+        {
+          "rows": [
+            22,
+            28
+          ],
+          "reasons": [
+            "Same email",
+            "Similar name at same company"
+          ],
+          "kept": {
+            "firstName": "Reid",
+            "lastName": "Lark",
+            "email": "reid.lark@pebblecart.example",
+            "phone": "+61415550146",
+            "title": "Warehouse Manager",
+            "company": "Pebblecart",
+            "country": "Australia",
+            "lastContacted": ""
+          }
+        }
+      ],
+      "domains": [
+        {
+          "domain": "brightforge.example",
+          "companyName": "Brightforge Manufacturing"
+        },
+        {
+          "domain": "fernbridge.example",
+          "companyName": "Fernbridge Consulting"
+        },
+        {
+          "domain": "harbourline.example",
+          "companyName": "Harbourline Logistics"
+        },
+        {
+          "domain": "kestrel-labs.example",
+          "companyName": "Kestrel Labs"
+        },
+        {
+          "domain": "pebblecart.example",
+          "companyName": "Pebblecart"
+        },
+        {
+          "domain": "morrow-studio.example",
+          "companyName": "Morrow Studio"
+        },
+        {
+          "domain": "quillandledger.example",
+          "companyName": "Quill & Ledger Accountants"
+        },
+        {
+          "domain": "willowgrid.example",
+          "companyName": "Willowgrid Energy"
+        }
+      ],
+      "asOf": "2026-12-10",
+      "stats": {
+        "rowsIn": 30,
+        "rowsOut": 24,
+        "duplicatesMerged": 6,
+        "fieldsFixed": 71,
+        "invalidEmails": 0,
+        "enrichedCompanies": 8
+      }
+    }
+  }
+}
